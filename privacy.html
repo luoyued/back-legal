@@ -1,440 +1,376 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="color-scheme" content="light" />
-  <title>Privacy Policy — BACK</title>
-  <style>
-    :root {
-      --bg: #f5f5f3;
-      --paper: #ffffff;
-      --text: #171717;
-      --muted: #6f6f6f;
-      --line: #e8e8e5;
-      --max-width: 820px;
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      margin: 0;
-      background: var(--bg);
-      color: var(--text);
-      font-family:
-        -apple-system,
-        BlinkMacSystemFont,
-        "SF Pro Text",
-        "SF Pro Display",
-        "Helvetica Neue",
-        Arial,
-        sans-serif;
-      font-size: 16px;
-      line-height: 1.72;
-      -webkit-font-smoothing: antialiased;
-      text-rendering: optimizeLegibility;
-    }
-
-    main {
-      width: min(calc(100% - 32px), var(--max-width));
-      margin: 48px auto;
-      padding: 72px 76px 56px;
-      background: var(--paper);
-      border: 1px solid var(--line);
-      border-radius: 18px;
-      box-shadow: 0 14px 40px rgba(0, 0, 0, 0.045);
-    }
-
-    header {
-      margin-bottom: 42px;
-    }
-
-    h1 {
-      margin: 0 0 8px;
-      font-size: clamp(34px, 5vw, 46px);
-      line-height: 1.08;
-      letter-spacing: -0.035em;
-      font-weight: 760;
-    }
-
-    .updated {
-      margin: 0;
-      color: var(--muted);
-      font-size: 14px;
-      font-weight: 500;
-    }
-
-    .intro {
-      margin-top: 26px;
-    }
-
-    section {
-      margin-top: 34px;
-    }
-
-    h2 {
-      margin: 0 0 12px;
-      font-size: 21px;
-      line-height: 1.35;
-      letter-spacing: -0.018em;
-      font-weight: 740;
-    }
-
-    h3 {
-      margin: 24px 0 8px;
-      font-size: 17px;
-      line-height: 1.45;
-      font-weight: 700;
-    }
-
-    p {
-      margin: 0 0 14px;
-    }
-
-    ul {
-      margin: 10px 0 16px;
-      padding-left: 22px;
-    }
-
-    li {
-      margin: 5px 0;
-      padding-left: 3px;
-    }
-
-    .path {
-      display: inline-block;
-      margin: 2px 0 14px;
-      padding: 10px 14px;
-      border: 1px solid var(--line);
-      border-radius: 10px;
-      background: #fafaf8;
-      font-weight: 650;
-      letter-spacing: -0.01em;
-    }
-
-    .contact {
-      padding: 18px 20px;
-      border: 1px solid var(--line);
-      border-radius: 12px;
-      background: #fafaf8;
-    }
-
-    .contact p {
-      margin: 5px 0;
-    }
-
-    footer {
-      margin-top: 52px;
-      padding-top: 30px;
-      border-top: 1px solid var(--line);
-    }
-
-    .brand {
-      margin: 0 0 3px;
-      font-size: 19px;
-      font-weight: 760;
-      letter-spacing: 0.035em;
-    }
-
-    .tagline {
-      margin: 0;
-      color: var(--muted);
-      font-size: 14px;
-    }
-
-    @media (max-width: 700px) {
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <title>Privacy Policy · back.</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        color-scheme: light;
+        scroll-behavior: smooth;
+      }
       body {
-        background: var(--paper);
-        font-size: 15.5px;
-      }
-
-      main {
-        width: 100%;
         margin: 0;
-        padding: 42px 22px 38px;
-        border: 0;
-        border-radius: 0;
-        box-shadow: none;
+        background: #f7f5ef;
+        color: #273229;
+        font:
+          16px/1.75 system-ui,
+          -apple-system,
+          BlinkMacSystemFont,
+          "Segoe UI",
+          "PingFang SC",
+          "Microsoft YaHei",
+          sans-serif;
       }
-
+      main {
+        max-width: 850px;
+        margin: auto;
+        padding: 44px 28px 64px;
+      }
       header {
-        margin-bottom: 34px;
+        border-bottom: 1px solid #dedfd4;
+        padding-bottom: 24px;
+        margin-bottom: 26px;
       }
-
-      section {
-        margin-top: 30px;
+      .brand {
+        font-family: Georgia, serif;
+        font-weight: 700;
+        font-size: 30px;
+        letter-spacing: -1px;
       }
-
+      nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px 20px;
+        margin: 16px 0;
+      }
+      a {
+        color: #3d6648;
+        text-underline-offset: 3px;
+      }
+      h1 {
+        font:
+          600 38px/1.2 Georgia,
+          "Songti SC",
+          serif;
+        margin: 22px 0 12px;
+      }
       h2 {
-        font-size: 20px;
+        font-size: 21px;
+        line-height: 1.4;
+        margin: 34px 0 10px;
       }
-
-      h3 {
-        font-size: 16.5px;
+      p {
+        margin: 0 0 14px;
       }
-    }
-
-    @media print {
-      body {
-        background: #fff;
+      .meta,
+      footer {
+        font-size: 13px;
+        color: #5b665b;
       }
-
-      main {
-        width: 100%;
-        max-width: none;
-        margin: 0;
-        padding: 0;
-        border: 0;
-        border-radius: 0;
-        box-shadow: none;
+      details {
+        border: 1px solid #dedfd4;
+        border-radius: 12px;
+        padding: 14px 18px;
+        background: #fffdf8;
       }
-    }
-  </style>
-</head>
-<body>
-  <main>
-    <header>
-      <h1>Privacy Policy</h1>
-      <p class="updated">Last Updated: September 2, 2026</p>
-
-      <div class="intro">
-        <p>
-          BACK ("BACK", "we", "us", or "our") respects your privacy. This Privacy Policy explains how BACK handles
-          information when you use the BACK mobile application (the "App").
-        </p>
-        <p>
-          Our goal is simple: BACK is designed to help you spend less time on your phone and more time in real life.
-          We therefore aim to collect and use as little information as reasonably necessary to provide the App.
-        </p>
-        <p>By using BACK, you acknowledge the practices described in this Privacy Policy.</p>
-      </div>
-    </header>
-
-    <section>
-      <h2>1. Information We Collect</h2>
-      <p>BACK is designed to minimize data collection.</p>
-      <p>Depending on the features you use, the App may process the following information.</p>
-
-      <h3>1.1 Session and Life Data</h3>
-      <p>When you use BACK, you may create information such as:</p>
-      <ul>
-        <li>Session start and end times</li>
-        <li>Session duration</li>
-        <li>Selected activity</li>
-        <li>Custom activity names, icons, and colors</li>
-        <li>Moments and reflections</li>
-        <li>Feelings selected after a Session</li>
-        <li>Journal or reflection content that you choose to create</li>
-        <li>Life statistics derived from your Session history</li>
-      </ul>
-      <p>This information is created by you through your use of the App.</p>
-
-      <h3>1.2 Device Motion Information</h3>
-      <p>BACK may use Apple's Core Motion framework to detect whether your device has been turned face down.</p>
-      <p>
-        This functionality is used only to support the BACK Session experience, including the optional face-down
-        confirmation and related haptic or voice feedback.
-      </p>
-      <p>BACK does not use motion information to:</p>
-      <ul>
-        <li>Track your physical location</li>
-        <li>Monitor your movements outside the App</li>
-        <li>Determine where you are</li>
-        <li>Build a personal profile</li>
-        <li>Sell or share your motion information with advertisers</li>
-      </ul>
-      <p>Motion information used for this functionality is processed locally by the App and is not transmitted to BACK's servers.</p>
-
-      <h3>1.3 App Preferences</h3>
-      <p>BACK may store your App preferences, such as:</p>
-      <ul>
-        <li>Light, Dark, or System theme preference</li>
-        <li>Voice preference</li>
-        <li>Haptic preference</li>
-        <li>Notification preference</li>
-        <li>Activity configuration</li>
-        <li>Other settings required to provide the App</li>
-      </ul>
-
-      <h3>1.4 iCloud Data</h3>
-      <p>If you enable iCloud Sync, your BACK data may be stored and synchronized using Apple's iCloud services.</p>
-      <p>iCloud is an Apple service and is subject to Apple's own terms and privacy practices.</p>
-      <p>BACK does not receive or use your iCloud data for advertising or user profiling.</p>
-      <p>If you disable iCloud Sync, BACK will no longer synchronize your BACK data through iCloud.</p>
-    </section>
-
-    <section>
-      <h2>2. Information We Do Not Collect</h2>
-      <p>BACK does not intentionally collect:</p>
-      <ul>
-        <li>Precise location information</li>
-        <li>Contacts</li>
-        <li>Photos</li>
-        <li>Camera content</li>
-        <li>Microphone recordings</li>
-        <li>Health data</li>
-        <li>Browsing history</li>
-        <li>Advertising identifiers for tracking</li>
-        <li>Your personal identity for advertising purposes</li>
-      </ul>
-      <p>BACK does not require you to create an account to use the core functionality of the App.</p>
-    </section>
-
-    <section>
-      <h2>3. How We Use Information</h2>
-      <p>Information processed by BACK is used only to provide and improve the functionality of the App.</p>
-      <p>For example, Session and Life data may be used to:</p>
-      <ul>
-        <li>Record your Sessions</li>
-        <li>Display your Session history</li>
-        <li>Calculate Life statistics</li>
-        <li>Display Moments and Reflections</li>
-        <li>Restore your Activities and preferences</li>
-        <li>Synchronize your data through iCloud when enabled</li>
-        <li>Provide the App's core features</li>
-      </ul>
-      <p>We do not use your personal data to build advertising profiles.</p>
-      <p>We do not sell your personal information.</p>
-    </section>
-
-    <section>
-      <h2>4. Data Storage</h2>
-      <p>BACK is designed with a local-first approach.</p>
-      <p>Where applicable, your BACK data is stored locally on your device.</p>
-      <p>If you enable iCloud Sync, supported BACK data may also be synchronized through Apple's iCloud infrastructure.</p>
-      <p>BACK does not operate a separate user account system for the core App experience.</p>
-    </section>
-
-    <section>
-      <h2>5. Data Sharing</h2>
-      <p>BACK does not sell, rent, or trade your personal information.</p>
-      <p>We do not share your Session history, Moments, Reflections, or other Life data with advertisers.</p>
-      <p>BACK may rely on Apple-provided services necessary to operate certain App functionality, including:</p>
-      <ul>
-        <li>App Store services</li>
-        <li>In-App Purchase services</li>
-        <li>iCloud services, when enabled</li>
-      </ul>
-      <p>Such services are governed by Apple's applicable terms and privacy policies.</p>
-      <p>BACK does not use third-party advertising networks.</p>
-      <p>BACK does not intentionally transmit your personal Life data to third-party analytics or advertising services.</p>
-    </section>
-
-    <section>
-      <h2>6. Subscriptions and Payments</h2>
-      <p>BACK may offer optional paid features through Apple's App Store.</p>
-      <p>Payments and subscription transactions are processed by Apple through Apple's App Store and In-App Purchase systems.</p>
-      <p>BACK does not receive your full payment card information.</p>
-      <p>
-        Information relating to your purchase or subscription may be provided to BACK by Apple as necessary to determine
-        whether a subscription or purchase entitlement is active.
-      </p>
-      <p>Your App Store purchases are also subject to Apple's applicable terms and policies.</p>
-    </section>
-
-    <section>
-      <h2>7. Data Retention</h2>
-      <p>BACK keeps your locally stored data for as long as you choose to keep it in the App.</p>
-      <p>You can delete your BACK data using the Delete Data function in Settings.</p>
-      <p>
-        Deleting all BACK data removes your Session history, Moments, Reflections, Life data, and related user-generated
-        content from the App.
-      </p>
-      <p>Your Activity configuration and App preferences are not deleted when you use the Delete Data function.</p>
-      <p>
-        If iCloud Sync is enabled, deletion is intended to apply to the corresponding synchronized BACK data as supported
-        by the App.
-      </p>
-    </section>
-
-    <section>
-      <h2>8. Deleting Your Data</h2>
-      <p>You can delete your BACK data directly from the App:</p>
-      <div class="path">Settings → Delete Data → Delete All Data</div>
-      <p>You will be asked to confirm the deletion before it takes place.</p>
-      <p>Once deleted, your BACK data cannot be recovered through the App.</p>
-      <p>
-        If you have questions about deletion or believe that additional information associated with you needs to be deleted,
-        you may contact us using the contact information provided below.
-      </p>
-    </section>
-
-    <section>
-      <h2>9. Children's Privacy</h2>
-      <p>BACK is not specifically directed to children.</p>
-      <p>We do not knowingly collect personal information from children in violation of applicable laws.</p>
-      <p>
-        If you believe that a child has provided personal information to us in a manner that violates applicable law,
-        please contact us so that we can take appropriate action.
-      </p>
-    </section>
-
-    <section>
-      <h2>10. Security</h2>
-      <p>We take reasonable measures to protect information processed by BACK.</p>
-      <p>However, no method of electronic storage or transmission can be guaranteed to be completely secure.</p>
-      <p>
-        Because BACK is designed to minimize data collection and use local storage where possible, we aim to reduce the
-        amount of personal information exposed to unnecessary systems.
-      </p>
-    </section>
-
-    <section>
-      <h2>11. Your Privacy Choices</h2>
-      <p>Depending on the features you use, you may:</p>
-      <ul>
-        <li>Choose whether to enable iCloud Sync</li>
-        <li>Choose whether to enable notifications</li>
-        <li>Choose whether to enable haptic feedback</li>
-        <li>Choose your voice preference</li>
-        <li>Delete your BACK data through Settings</li>
-      </ul>
-      <p>You may also manage relevant device permissions through Apple's system Settings.</p>
-    </section>
-
-    <section>
-      <h2>12. Changes to This Privacy Policy</h2>
-      <p>We may update this Privacy Policy from time to time.</p>
-      <p>When we make material changes, we may update the "Last Updated" date at the top of this policy.</p>
-      <p>
-        Your continued use of BACK after an updated Privacy Policy becomes effective means that you acknowledge the
-        updated policy.
-      </p>
-    </section>
-
-    <section>
-      <h2>13. Contact Us</h2>
-      <p>If you have questions about this Privacy Policy, privacy practices, or your data, please contact us:</p>
-      <div class="contact">
-        <p><strong>Email:</strong> [YOUR SUPPORT EMAIL]</p>
-        <p><strong>App:</strong> BACK</p>
-        <p><strong>Developer:</strong> [YOUR NAME OR COMPANY NAME]</p>
-      </div>
-    </section>
-
-    <section>
-      <h2>14. Apple Platform Services</h2>
-      <p>BACK is designed for Apple platforms and may use Apple services and frameworks to provide its functionality.</p>
-      <p>These services may include:</p>
-      <ul>
-        <li>Core Motion</li>
-        <li>iCloud</li>
-        <li>App Store</li>
-        <li>StoreKit / In-App Purchase</li>
-      </ul>
-      <p>Your use of Apple services is also subject to Apple's applicable terms and privacy practices.</p>
-    </section>
-
-    <footer>
-      <p class="brand">BACK</p>
-      <p class="tagline">Leave your phone. Return to life.</p>
-    </footer>
-  </main>
-</body>
+      summary {
+        cursor: pointer;
+        font-weight: 600;
+      }
+      details a {
+        display: block;
+        padding: 3px 0;
+        font-size: 14px;
+      }
+      footer {
+        border-top: 1px solid #dedfd4;
+        margin-top: 42px;
+        padding-top: 20px;
+      }
+      section {
+        scroll-margin-top: 20px;
+      }
+      @media (max-width: 500px) {
+        main {
+          padding: 28px 20px 40px;
+        }
+        h1 {
+          font-size: 32px;
+        }
+      }
+      @media print {
+        body {
+          background: white;
+        }
+        main {
+          max-width: none;
+          padding: 0;
+        }
+        nav,
+        details {
+          display: none;
+        }
+        h2 {
+          break-after: avoid;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="brand">back.</div>
+        <h1>Privacy Policy</h1>
+        <p class="meta">Revision date: December 16, 2026</p>
+      </header>
+      <article>
+        <section>
+          <h2>1. About this policy and the provider</h2>
+          <p>
+            back. (the App) is a personal lifestyle tool for making room for
+            real-life activities. This policy describes how the App and its
+            provider handle information. The provider is the developer
+            identified in the App Store listing. For privacy requests, contact
+            <a href="mailto:allanbestone@163.com">allanbestone@163.com</a>. The
+            App does not require a separate back. account for its core
+            functions. Your Apple Account may be needed for purchases or iCloud.
+            This policy covers the App and its legal pages; Apple and other
+            destinations you choose have their own privacy practices.
+          </p>
+        </section>
+        <section>
+          <h2>2. Your Moments and preferences</h2>
+          <p>
+            When you record a Moment, the App processes the activity or
+            category, any custom name you choose, start and end times, recorded
+            duration and pauses, optional feelings and journal text, record
+            identifiers and related artwork information. These records are used
+            to display your Moments, filter your history, create Moment cards
+            and Little World artwork, and calculate Reflect summaries.
+          </p>
+          <p>
+            The App also stores preferences and operational information needed
+            for recording, onboarding, voice playback, haptic feedback,
+            reminders and synchronization. Personal or sensitive information may
+            be included in text you choose to enter; the App does not require
+            medical records or diagnoses. Moment information is not used for
+            advertising or cross-app tracking.
+          </p>
+        </section>
+        <section>
+          <h2>3. Motion, timers and reminders</h2>
+          <p>
+            During motion-assisted recording, the App processes device motion,
+            gravity, acceleration, orientation and supported proximity
+            information locally to manage timing. Raw sensor samples are not
+            sent to the developer's servers. The resulting Moment record may be
+            synchronized as described below. You may also start a Moment without
+            flipping your phone.
+          </p>
+          <p>
+            Voice feedback is playback, not microphone recording. With
+            notification permission, the App schedules daily reminders on the
+            device according to your settings. You may turn reminders off in the
+            App or manage notification permission in system Settings.
+          </p>
+        </section>
+        <section>
+          <h2>4. Live Activities and visible information</h2>
+          <p>
+            On supported devices, the App uses ActivityKit and a widget
+            extension to display an active Moment on the Lock Screen and Dynamic
+            Island. The system activity receives a session identifier, category
+            labels, artwork reference, recording status, manual-mode state and,
+            when ended, a duration summary, together with display metadata.
+            Updates are initiated locally; the current implementation does not
+            use remote Live Activity push updates. Information shown on the Lock
+            Screen may be visible to others near your device. You can dismiss
+            Live Activities or manage their availability in system Settings.
+            System limitations may affect how long an activity remains visible.
+          </p>
+        </section>
+        <section>
+          <h2>5. Local storage and iCloud</h2>
+          <p>
+            Moment records and related information are stored in the App's local
+            database and settings. iCloud synchronization is available with
+            eligible Pro access and requires an allowed sync preference and
+            available Apple services. The default sync preference is on;
+            synchronization does not run without eligible access. When the
+            conditions are met, the App uses the private CloudKit database
+            associated with your iCloud account to synchronize supported
+            activity, Moment and journal records and related synchronization and
+            deletion metadata. Apple may deliver silent CloudKit change
+            notifications to coordinate synchronization.
+          </p>
+          <p>
+            You can turn off synchronization in Settings when the control is
+            available. Turning off synchronization or losing eligible Pro access
+            stops eligible synchronization but does not automatically erase
+            existing iCloud copies. Local data and pending changes remain;
+            synchronization may reconcile them when the required conditions are
+            restored. Apple's privacy policy applies to Apple's services.
+          </p>
+        </section>
+        <section>
+          <h2>6. Purchases, connections and support</h2>
+          <p>
+            Apple processes purchases and payments. The App uses StoreKit to
+            obtain product and price information, verify purchase entitlements
+            and restore purchases. It caches entitlement status and expiration
+            locally. We do not receive your full payment card details.
+          </p>
+          <p>
+            When you check for updates, the App may contact Apple's App Store
+            lookup service using the App's bundle identifier. Opening remotely
+            hosted legal pages may involve GitHub Pages and network providers
+            processing connection information such as IP addresses and request
+            details; GitHub logs visitor IP addresses for security.
+          </p>
+          <p>
+            If you contact us, we receive the email address, message and
+            attachments you voluntarily send, and use them to respond and
+            troubleshoot. Avoid sending unnecessary personal information. The
+            App also keeps local operational logs, such as timestamps, operation
+            categories and error details, for troubleshooting.
+          </p>
+        </section>
+        <section>
+          <h2>7. Sharing and Photos</h2>
+          <p>
+            The App can create images of individual Moment cards and Little
+            World artwork. Where the relevant feature is available, you may
+            choose to save an image to Photos or share it through the system
+            share interface. Saving to Photos uses add-only authorization when
+            required; the feature does not require browsing your existing photo
+            library.
+          </p>
+          <p>
+            An image you choose to share may contain your personal information.
+            Your selected recipient or service handles that copy under its own
+            rules. Review the image and destination before sharing. Copies saved
+            to Photos or shared outside the App are not controlled by the App's
+            deletion functions.
+          </p>
+        </section>
+        <section>
+          <h2>8. Disclosures and data not requested</h2>
+          <p>
+            The App does not sell personal information, use third-party
+            advertising networks, or use Moment content for targeted advertising
+            or cross-app tracking. The current features do not request precise
+            location, contacts, camera capture, microphone recordings, HealthKit
+            records or browsing history. The App does not require access to your
+            existing photo library for artwork saving. Information may be
+            processed by Apple for App Store, CloudKit, notifications and system
+            functionality, by GitHub for legal-page hosting, and by email
+            services for support you initiate. We will require service providers
+            acting on our behalf to protect personal information consistently
+            with this policy and applicable requirements. We may disclose
+            information we actually hold where legally required or necessary to
+            protect lawful rights or safety, subject to applicable law. We do
+            not claim access to information that remains only on your device or
+            in your private iCloud account.
+          </p>
+        </section>
+        <section>
+          <h2>9. Retention and deletion</h2>
+          <p>
+            Moment records are kept until you delete them or otherwise remove
+            their storage. You may delete a single Moment from its details or
+            use Settings &gt; Manage your data &gt; Delete all moments. Bulk
+            deletion removes Moments created through the confirmation time,
+            including their notes and feelings, and keeps later-created Moments
+            and preferences.
+          </p>
+          <p>
+            Cloud deletion is queued and processed when iCloud synchronization
+            is eligible and available. It may be delayed while offline, while
+            synchronization is off, after Pro access ends or during Apple
+            service issues. Synchronization and deletion markers are retained to
+            prevent deleted records from returning. If cloud synchronization is
+            unavailable, contact us for guidance on managing remaining iCloud
+            data. Uninstalling the App does not necessarily delete iCloud copies
+            or Apple backups; deleting Moments does not remove images saved or
+            shared outside the App.
+          </p>
+          <p>
+            Local operational logs are stored separately from Moment records and
+            are not removed by Delete all moments; there is currently no fixed
+            automatic expiry in the log writer. Support correspondence is
+            retained as needed to handle the request and comply with applicable
+            law. You may contact us to request deletion of information we
+            actually hold.
+          </p>
+        </section>
+        <section>
+          <h2>10. Your choices and privacy rights</h2>
+          <p>
+            You may use core recording without a separate account, choose manual
+            recording, manage reminders, voice and haptics, manage Live
+            Activities through system settings, disable iCloud synchronization
+            when available and delete Moments.
+          </p>
+          <p>
+            Where applicable law grants rights of access, correction, deletion,
+            portability, restriction, objection, withdrawal of consent or
+            complaint to a regulator, you may contact us to exercise them. These
+            statutory rights are distinct from the functions provided in the
+            App. Withdrawal of consent does not affect prior lawful processing.
+            We may request information reasonably needed to verify a request and
+            will respond as required by law. Where applicable, processing is
+            based on providing requested functions, consent or user choices,
+            legitimate interests in security and support, or legal obligations,
+            as permitted by law. No Pro subscription is required to submit a
+            statutory privacy request.
+          </p>
+        </section>
+        <section>
+          <h2>11. Security, international processing and children</h2>
+          <p>
+            We take reasonable steps to protect information, including local app
+            storage and Apple's private CloudKit service for eligible
+            synchronization. No storage or transmission method is completely
+            secure. Protect your device and Apple Account and take care when
+            sharing personal information.
+          </p>
+          <p>
+            Apple, GitHub and email services may process information in
+            different countries or regions. For information we control, we will
+            comply with applicable international transfer requirements. The App
+            is not specifically directed to children and we do not knowingly
+            collect children's personal information in violation of law. A
+            parent or guardian may contact us about information a child has
+            provided to us.
+          </p>
+        </section>
+        <section>
+          <h2>12. Changes and contact</h2>
+          <p>
+            We will update this policy if our practices change, identify the
+            revision date, and provide notice or obtain fresh consent where
+            required by law. Contact:
+            <a href="mailto:allanbestone@163.com">allanbestone@163.com</a>.
+            Provider: the developer identified in the App Store listing. The
+            policy is available in English and Simplified Chinese with the same
+            intended meaning. Nothing in either version limits mandatory rights
+            under applicable law.
+          </p>
+        </section>
+      </article>
+      <footer>
+        <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>
+        ·
+        <a
+          href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
+          >GitHub Privacy Statement</a
+        >
+        <p>back. — Leave your phone. Return to life.</p>
+      </footer>
+    </main>
+  </body>
 </html>
