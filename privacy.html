@@ -125,7 +125,7 @@
       <header>
         <div class="brand">back.</div>
         <h1>Privacy Policy</h1>
-        <p class="meta">Revision date: December 16, 2026</p>
+        <p class="meta">Revision date: December 25, 2026</p>
       </header>
       <article>
         <section>
@@ -199,11 +199,11 @@
             Moment records and related information are stored in the App's local
             database and settings. iCloud synchronization is available with
             eligible Pro access and requires an allowed sync preference and
-            available Apple services. The default sync preference is on;
-            synchronization does not run without eligible access. When the
+            available Apple services. Synchronization is off by default and must be
+            enabled by the user; it does not run without eligible access. When the
             conditions are met, the App uses the private CloudKit database
             associated with your iCloud account to synchronize supported
-            activity, Moment and journal records and related synchronization and
+            Moment records, including optional feelings and reflections, and related synchronization and
             deletion metadata. Apple may deliver silent CloudKit change
             notifications to coordinate synchronization.
           </p>
@@ -221,8 +221,9 @@
           <p>
             Apple processes purchases and payments. The App uses StoreKit to
             obtain product and price information, verify purchase entitlements
-            and restore purchases. It caches entitlement status and expiration
-            locally. We do not receive your full payment card details.
+            and restore purchases. Paid features are authorized using verified StoreKit
+            entitlements, not a stored local purchase flag. We do not receive your
+            full payment card details.
           </p>
           <p>
             When you check for updates, the App may contact Apple's App Store
@@ -235,8 +236,9 @@
             If you contact us, we receive the email address, message and
             attachments you voluntarily send, and use them to respond and
             troubleshoot. Avoid sending unnecessary personal information. The
-            App also keeps local operational logs, such as timestamps, operation
-            categories and error details, for troubleshooting.
+            App may emit limited non-personal operational error information through
+            Apple system logging. Release builds do not write detailed logs to an
+            App-managed log file.
           </p>
         </section>
         <section>
@@ -288,23 +290,27 @@
             and preferences.
           </p>
           <p>
-            Cloud deletion is queued and processed when iCloud synchronization
-            is eligible and available. It may be delayed while offline, while
-            synchronization is off, after Pro access ends or during Apple
-            service issues. Synchronization and deletion markers are retained to
-            prevent deleted records from returning. If cloud synchronization is
-            unavailable, contact us for guidance on managing remaining iCloud
-            data. Uninstalling the App does not necessarily delete iCloud copies
-            or Apple backups; deleting Moments does not remove images saved or
-            shared outside the App.
+            Ordinary cloud deletion is queued for eligible synchronization.
+            Separately, Settings &gt; Manage your data &gt; Delete all iCloud
+            moments allows you to request deletion even without Pro access.
+            It disables sync on this device and removes discovered Moment content
+            in the authorized iCloud account, including matching local copies.
+            Purely local Moments are kept. Minimal deletion markers (record ID,
+            deletion time and deletion flag) are retained to prevent deleted
+            records from returning. Keep the authorized Apple Account available,
+            stop recording and syncing on other devices during deletion, and
+            retry the action if interrupted. Records uploaded during discovery or
+            a retry may be included; later uploads may remain. Uninstalling the
+            App does not necessarily delete iCloud copies or Apple backups;
+            deletion does not remove images saved or shared outside the App.
           </p>
           <p>
-            Local operational logs are stored separately from Moment records and
-            are not removed by Delete all moments; there is currently no fixed
-            automatic expiry in the log writer. Support correspondence is
-            retained as needed to handle the request and comply with applicable
-            law. You may contact us to request deletion of information we
-            actually hold.
+            Release builds no longer create App-managed operational log files.
+            System log retention is controlled by the platform. Earlier
+            development-build files, if present, are not automatically erased by
+            Moment deletion. Support correspondence is retained as needed to handle
+            the request and comply with applicable law. You may contact us to
+            request deletion of information we actually hold.
           </p>
         </section>
         <section>
